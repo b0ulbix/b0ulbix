@@ -5,7 +5,7 @@ Développeur d'applications junior, basé à La Roche-sur-Yon (85).
 - 🎓 Bachelor Concepteur Développeur d'Applications (Bac+3, RNCP 6) à l'ENI, en cours, après un BTS SIO option SLAM
 - 🔎 **Je recherche une alternance d'un an** (Vendée, Charente-Maritime ou à distance) et reste ouvert au télétravail
 - 💼 2 stages de développement : application de gestion des commandes, CRM interne, refonte d'une boutique **Shopify**, automatisation de contenus par IA
-- 🤖 Je développe avec un assistant IA (Claude Code) et je l'indique dans mes projets
+- 🤖 Je développe avec un assistant IA (Claude Code) et je l'indique dans mes projets récents
 
 ### 📌 À voir en premier
 | Projet | En bref | Techno |
@@ -26,4 +26,4 @@ Développeur d'applications junior, basé à La Roche-sur-Yon (85).
 [LinkedIn](https://www.linkedin.com/in/ethan-vandenbon/) · ethan85vdb@gmail.com
 
 ---
-🇬🇧 *Junior application developer from France, looking for a one-year work-study contract (alternance) or a remote job. PHP, Python, JavaScript, C#, SQL. I build with an AI coding assistant and say so in each project.*
+🇬🇧 *Junior application developer from France, looking for a one-year work-study contract (alternance) or a remote job. PHP, Python, JavaScript, C#, SQL. I build with an AI coding assistant and say so in my recent projects.*
